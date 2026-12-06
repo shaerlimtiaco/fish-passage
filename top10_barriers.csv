@@ -1,0 +1,11 @@
+,route,MilePost_Meas,Stream_Name,Percent_Passable_Desc,gain_miles,chinook,PITotal_Qty
+1,SR 167,10.6499996,Milwaukee Canal,33,10.16,True,41.6899986
+2,SR 167,8.05000019,Milwaukee Canal,67,14.99,True,37.4500008
+3,SR 167,16.1200008,Mill Cr,67,15.75,True,36.5200005
+4,SR 509,2.97000003,Wapato Cr,Unknown,11.5,True,34.1599998
+5,I-90,22.3700008,EF Issaquah Cr,33,2.38,True,33.6699982
+6,,24.4200001,Miller Cr,33,3.59,False,33.6599998
+7,I-90,13.8299999,Lewis Cr,0,2.7,True,33.2999992
+8,SR 161,35.0099983,EF Hylebos Cr,0,3.31,False,32.9799995
+9,SR 16,0.189999998,McCormick Cr,33,3.24,True,32.4099998
+10,SR 167,10.0,Milwaukee Canal,67,11.16,False,30.3400002
