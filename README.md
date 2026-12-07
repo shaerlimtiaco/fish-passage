@@ -38,6 +38,18 @@ WSDOT locates highway features by **route and milepost**. I downloaded the state
 - **Found a consistent milepost equation on SR 509:** sign mileposts (SRMP) run about 4.8 miles behind the true distance along the route (ARM) for barriers in the Burien area, a sign of past realignment.
 - **Flagged 2 records for the data steward:** both on North Fork Hamm Creek, 1,287 and 2,463 feet from their recorded highways, suggesting coordinate errors.
 
+
+## Injunction status and remaining habitat
+
+I joined WSDOT's **injunction barrier list** and **delivery plan** layers by site number to see which barriers the 2013 federal court injunction requires WSDOT to fix by 2030, and which are already in progress.
+
+- **199 of the 363 uncorrected barriers are on the injunction list**; 164 are not legally required by 2030.
+- Of those 199, **62 are in design and 20 are under construction contract**; 117 are not in either current delivery plan layer.
+- **Habitat behind injunction barriers: 153.9 miles** using WSDOT's incremental (no-overlap) gain, versus 237.7 miles if each barrier's full upstream gain is summed. The simple sum overcounts by about 54%.
+- **48.7 miles (about a third) sit behind injunction barriers not yet in design or construction.** The largest are Mill Creek (6.46 miles) and the Milwaukee Canal (4.50 miles) under SR 167, both chinook streams and both top-ranked by WDFW's Priority Index.
+
+"Not yet scheduled" means not in the current delivery plan layers; it does not mean WSDOT has no plans for those sites.
+
 ## Data
 
 - **WSDOT Uncorrected Fish Passage Barriers Statewide**, from WDFW's Fish Passage and Diversion Screening Inventory, pulled live from WSDOT's ArcGIS REST service on December 5, 2026. The dataset is updated quarterly.

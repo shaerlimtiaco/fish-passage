@@ -1,0 +1,11 @@
+,route,MilePost_Meas,Stream_Name,Percent_Passable_Desc,incremental_miles,chinook
+1,SR 167,16.1200008,Mill Cr,67,6.46,True
+2,SR 167,10.6499996,Milwaukee Canal,33,4.5,True
+3,I-405,19.1200008,Forbes Cr,0,2.93,False
+4,SR 599,0.620000005,Southgate Cr,Unknown,2.62,True
+5,SR 18,0.289999992,unnamed,33,1.42,False
+6,I-5,154.389999,Gilliam Cr,0,1.39,True
+7,I-405,15.0900002,Yarrow Cr,0,1.24,False
+8,SR 162,3.70000005,Alderton Cr,33,1.12,False
+9,I-405,13.1599998,Sturtevant Cr,33,1.1,False
+10,SR 16,15.1599998,unnamed,0,0.97,True
