@@ -93,4 +93,4 @@ I rebuilt this project in ArcGIS Pro to show the same analysis in an Esri workfl
 
 ![ModelBuilder model](arcgis-pro/model.png)
 
-*Built with ArcGIS Pro (Basic license level).*
+**[Live ArcGIS Online dashboard](https://www.arcgis.com/apps/dashboards/105ff450d7454e05908d9d14a31361b2)** · *Built with ArcGIS Pro (Basic license level).*
