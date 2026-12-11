@@ -64,3 +64,33 @@ Python (GeoPandas, pandas, NumPy, Shapely, requests) · ArcGIS REST API · linea
 
 - Rebuild the workflow in ArcGIS Pro as a ModelBuilder model and ArcPy script tool
 - Add the barriers to my [Puget Sound Hazards Web Map](https://shaerlimtiaco.github.io/puget-sound-web-map/)
+
+## ArcGIS Pro version
+
+I rebuilt this project in ArcGIS Pro to show the same analysis in an Esri workflow, with a geodatabase designed so bad values can't get in.
+
+![Barriers by priority](arcgis-pro/map_priority.png)
+
+**Geodatabase design** ([schema](arcgis-pro/barriers_schema.xml))
+- Five coded value domains (correction status, passability, county, yes/no, yes/no/unknown), so fields only accept valid values
+- A feature type subtype: culvert, dam, natural barrier or other
+- Editor tracking and GlobalIDs, so every edit records who made it and when
+
+![Correction status domain](arcgis-pro/domains.png)
+
+**Data cleanup**, done with an ArcPy script ([notebook](arcgis-pro/))
+- Converted review dates from text to real dates
+- Converted injunction and chinook flags from -1/0 text to Yes/No
+- Flagged 5 records with invalid passability values ("N/A" or blank) in a QA field instead of guessing
+
+**Priority** calculated with Arcade: 117 barriers are **High** (on the court injunction but not yet scheduled), 82 are Medium and 164 are Standard. That matches the Python version of this project exactly.
+
+**Script tool:** a Barrier Priority Report ([script](arcgis-pro/barrier_priority_report.py)) that lets anyone pick a county and export the top barriers to a CSV, with no code.
+
+![Script tool](arcgis-pro/script_tool.png)
+
+**ModelBuilder:** a model that selects High priority barriers and sums habitat gain by stream, so the analysis reruns with one click when the data changes. Mill Creek tops the named streams. "Unnamed" ranks first only because it groups many separate unnamed tributaries, so I treat it as a caveat, not a finding.
+
+![ModelBuilder model](arcgis-pro/model.png)
+
+*Built with ArcGIS Pro (Basic license level).*
